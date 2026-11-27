@@ -6,7 +6,7 @@
     "fluid": "ingkets:item/ingket_fluid_drip"
   },
   "fluid": "minecraft:empty",
-  "flip_gas": false,
+  "flip_gas": true,
   "cover_is_mask": false,
   "apply_tint": true,
   "apply_fluid_luminosity": true
