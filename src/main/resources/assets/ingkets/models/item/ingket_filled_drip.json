@@ -1,0 +1,13 @@
+{
+  "loader": "forge:fluid_container",
+  "parent": "forge:item/default",
+  "textures": {
+    "base": "ingkets:item/ingket_empty",
+    "fluid": "ingkets:item/ingket_fluid_drip"
+  },
+  "fluid": "minecraft:empty",
+  "flip_gas": false,
+  "cover_is_mask": false,
+  "apply_tint": true,
+  "apply_fluid_luminosity": true
+}
